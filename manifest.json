@@ -1,0 +1,20 @@
+{
+    "manifest_version": 2,
+    "name": "YouTube Speed Controller",
+    "version": "1.0",
+    "description": "A, S, D, Z, X tuşlarıyla YouTube video hızını kontrol edin",
+    "content_scripts": [
+        {
+            "matches": [
+                "*://*.youtube.com/*"
+            ],
+            "js": [
+                "content.js"
+            ],
+            "run_at": "document_end"
+        }
+    ],
+    "permissions": [
+        "*://*.youtube.com/*"
+    ]
+}

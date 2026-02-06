@@ -1,0 +1,17 @@
+# IDE ve Editor dosyaları
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# İşletim Sistemi dosyaları
+.DS_Store
+Thumbs.db
+
+# Node modules (eğer ileride gerekirse)
+node_modules/
+
+# Geçici dosyalar
+*.log
+*.tmp
